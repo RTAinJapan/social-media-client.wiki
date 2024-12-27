@@ -13,6 +13,6 @@
 | TWITTER_USER_EMAIL | Twitterアカウントのメールアドレス | `'hoge@example.com'` |
 | PUPPETEER_HEADLESS | headless mode（ウインドウ立ち上げなし）で起動するかどうか。 | `true` |
 | PUPPETEER_SCREENSHOT_PATH | puppeteerがブラウザのスクショ画像を出力するディレクトリ | `/etc/social-media-client/screenshots` |
-| RUNDATA_API_URL | 走者解説情報のAPI | 'https://script.google.com/macros/s/xxxxxxxxxx/exec' |
+| RUNDATA_API_URL | 走者解説情報のAPI | `'https://script.google.com/macros/s/xxxxxxxxxx/exec'` |
 
 Dockerコンテナで起動する場合、ホストに各種ファイル(DBやスクショ)が見えるようにするには各種パスのmountをする必要があることに注意
