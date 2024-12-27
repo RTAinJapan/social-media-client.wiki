@@ -7,7 +7,7 @@
 | DISCORD_CLIENT_SECRET | Discord ApplicationにおけるClient Secret | `'hogehogehoge'` |
 | SERVER_ORIGIN | このサーバがデプロイされてるOrigin | `'https://twitter.hoge.com'` |
 | DISCORD_SERVER_ID | このクライアントを操作する権限のある人間が所属しているべきサーバID | `'123456789'` |
-| DISCORD_VALID_ROLE_IDS | このクライアントを操作する権限のあるRoll ID。複数指定する時はカンマ区切り | `'1234567,345678,9876654' |
+| DISCORD_VALID_ROLE_IDS | このクライアントを操作する権限のあるRoll ID。複数指定する時はカンマ区切り | `'1234567,345678,9876654'` |
 | TWITTER_USERNAME | Twitterアカウントのユーザ名(screen_name) | `'rtainjapan'` |
 | TWITTER_PASSWORD | Twitterアカウントのパスワード | `'passw0rd'` |
 | TWITTER_USER_EMAIL | Twitterアカウントのメールアドレス | `'hoge@example.com'` |
